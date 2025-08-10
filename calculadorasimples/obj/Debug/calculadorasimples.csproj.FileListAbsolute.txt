@@ -1,0 +1,8 @@
+E:\TPA\calculadorasimples\calculadorasimples\obj\Debug\calculadorasimples.csprojResolveAssemblyReference.cache
+E:\TPA\calculadorasimples\calculadorasimples\obj\Debug\calculadorasimples.MainForm.resources
+E:\TPA\calculadorasimples\calculadorasimples\obj\Debug\calculadorasimples.csproj.GenerateResource.Cache
+E:\TPA\calculadorasimples\calculadorasimples\bin\Debug\calculadorasimples.exe.config
+E:\TPA\calculadorasimples\calculadorasimples\bin\Debug\calculadorasimples.exe
+E:\TPA\calculadorasimples\calculadorasimples\bin\Debug\calculadorasimples.pdb
+E:\TPA\calculadorasimples\calculadorasimples\obj\Debug\calculadorasimples.exe
+E:\TPA\calculadorasimples\calculadorasimples\obj\Debug\calculadorasimples.pdb
